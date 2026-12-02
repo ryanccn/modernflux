@@ -14,10 +14,10 @@
     "sass": "^1.108.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "picocolors": "^1.1.1",
     "typescript": "^7.0.2",
-    "wrangler": "^4.166.0"
+    "wrangler": "^4.169.1"
   },
   "devEngines": {
     "runtime": {
