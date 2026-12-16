@@ -11,13 +11,13 @@
   },
   "dependencies": {
     "lightningcss": "^1.32.0",
-    "sass": "^1.108.2"
+    "sass": "^1.109.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "picocolors": "^1.1.1",
     "typescript": "^7.0.2",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.173.1"
   },
   "devEngines": {
     "runtime": {
