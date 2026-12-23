@@ -170,8 +170,8 @@ importers:
         specifier: ^1.32.0
         version: 1.33.0
       sass:
-        specifier: ^1.109.0
-        version: 1.109.0
+        specifier: ^2.2.0
+        version: 2.2.0
     devDependencies:
       '@types/node':
         specifier: ^26.6.12
@@ -1219,8 +1219,8 @@ packages:
     resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
     engines: {node: '>= 20.19.0'}
 
-  sass@1.109.0:
-    resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
+  sass@2.2.0:
+    resolution: {integrity: sha512-+siJGE7GCLFbsU2n1E0QsqE0qwCqDRFTkCV12yfjTvHGT5i/n5GRYQia+IdbSQgKmAi6kxiZbd9ePPKqPA2RkA==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -1967,7 +1967,7 @@ snapshots:
 
   readdirp@5.1.1: {}
 
-  sass@1.109.0:
+  sass@2.2.0:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.1.9
