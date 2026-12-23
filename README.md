@@ -21,6 +21,14 @@ Currently, Modernflux has two color schemes available: Catppuccin and Flexoki. E
 | Catppuccin   | `latte`, `frappe`, `macchiato`, `mocha`, `system-frappe`, `system-macchiato`, `system-mocha` | `rosewater`, `flamingo`, `pink`, `mauve`, `red`, `maroon`, `peach`, `yellow`, `green`, `teal`, `sky`, `sapphire`, `blue`, `lavender` |
 | Flexoki      | `light`, `dark`, `system`                                                                    | `red`, `orange`, `yellow`, `green`, `cyan`, `blue`, `purple`, `magenta`                                                              |
 
+Catppuccin (`system-mocha`, `blue`), dark and light:
+
+![Catppuccin, dark and light](/.github/catppuccin.png)
+
+Flexoki (`system`, `blue`), dark and light:
+
+![Flexoki, dark and light](/.github/flexoki.png)
+
 `system*` themes adapt to whichever color scheme is selected in Miniflux's "Theme" application setting. If you want Modernflux to adapt to the system color scheme, set Miniflux's theme to "System - Sans Serif" or "System - Serif".
 
 ### CSS `@import`
