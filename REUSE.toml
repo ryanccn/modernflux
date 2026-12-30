@@ -8,6 +8,8 @@ path = [
   "pnpm-lock.yaml",
   ".prettierrc",
   ".github/demo.png",
+  ".github/catppuccin.png",
+  ".github/flexoki.png",
 ]
 SPDX-FileCopyrightText = "2025 Ryan Cao <hello@ryanccn.dev>"
 SPDX-License-Identifier = "AGPL-3.0-or-later"
