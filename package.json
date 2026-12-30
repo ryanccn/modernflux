@@ -17,7 +17,7 @@
     "@types/node": "^26.6.12",
     "picocolors": "^1.1.1",
     "typescript": "^7.1.2",
-    "wrangler": "^4.176.0"
+    "wrangler": "^4.177.0"
   },
   "devEngines": {
     "runtime": {
